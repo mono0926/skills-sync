@@ -97,6 +97,8 @@ global:
 # --- パスごとの個別インストール (${HOME} または該当ディレクトリ配下) ---
 # プロジェクトごとにローカルでインストールしたいSkillを設定します。
 # 存在しないパスはエラーを出さずにスキップされます。
+~/Git/my-3d-project
+  earthtojake/text-to-cad:
 ~/Git/my-finance-app:
   kazukinagata/shinkoku:
   googleworkspace/cli:
