@@ -67,6 +67,8 @@ global:
     - responsive-design
   google-deepmind/science-skills:
     - literature-search-openalex
+  google-gemini/demolab:
+    - gemini-frontend-design
   # madteacher/mad-agents-skills:
   #   - '*'
   #   - '!flutter-navigation' # flutter-routing-and-navigation を優先するため
@@ -118,7 +120,7 @@ global:
     - '*workflow*'
 
 ~/Git/my-workspace:
-  my-org/my-workspace-rules:
+  # my-org/my-workspace-rules: # SKILL.md が存在しないため（ルールのみ）
   googleworkspace/cli:
     - '*calendar*'
     - '*docs*'
