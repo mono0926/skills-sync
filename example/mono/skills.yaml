@@ -2,9 +2,9 @@ global:
   # 全スキルインストールの場合は空リストにする
   mono0926/skills:
     - '!flutter-upgrade-3-47'
-    - '!flutter-upgrade-3-50' # Flutter 3.50 移行完了済み＆description肥大化抑止のため除外
-    - '!bambu-filament-tracker' # ~/Git/my-3d-project へプロジェクト限定移動
-    - '!pdf-spread-splitter' # ~/Git/my-pdf-tools へプロジェクト限定移動
+    - '!flutter-upgrade-3-50' # 移行完了済み＆description肥大化抑止のため除外
+    - '!bambu-filament-tracker' # プロジェクト限定へ移動
+    - '!pdf-spread-splitter' # プロジェクト限定へ移動
   mono0926/skills-sync:
   googlecolab/google-colab-cli:
     - colab-operator
@@ -33,14 +33,13 @@ global:
   mono0926/skills:
     - bambu-filament-tracker
   earthtojake/text-to-cad:
-  heyixuan2/bambu-studio-ai: # Bambu Lab P2S 活用のため
+  heyixuan2/bambu-studio-ai:
     - bambu-studio-ai
 ~/Git/my-pdf-tools:
   mono0926/skills:
     - pdf-spread-splitter
 ~/Git/my-finance-app:
-  my-org/my-finance-skills:
-  kazukinagata/shinkoku:
+  # my-org/my-private-skills:
   googleworkspace/cli:
     - '*calendar*'
     - '*docs*'
@@ -54,9 +53,8 @@ global:
     - '*slides*'
     - '*tasks*'
     - '*workflow*'
-
 ~/Git/my-workspace:
-  # my-org/my-workspace-rules: # SKILL.md が存在しないため（ルールのみ）
+  # my-org/my-workspace-rules:
   googleworkspace/cli:
     - '*calendar*'
     - '*docs*'
