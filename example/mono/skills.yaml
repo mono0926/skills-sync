@@ -6,6 +6,7 @@ global:
     - '!bambu-filament-tracker' # プロジェクト限定へ移動
     - '!pdf-spread-splitter' # プロジェクト限定へ移動
   mono0926/skills-sync:
+  rive-app/skills:
   googlecolab/google-colab-cli:
     - colab-operator
   github/gh-stack:
